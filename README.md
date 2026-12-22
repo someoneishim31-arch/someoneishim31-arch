@@ -34,7 +34,7 @@
 
 #### Flight log
 
-- `MSN-01` **vesper-visualiser** · Word-by-word synced music visualizer in Rust (Tauri v2) with global Windows SMTC, WASAPI loopback audio reactivity, Liquid Glass Spotify Library, playlist pinning, and 60fps kinetic lyrics.  
+- `MSN-01` **[vesper-visualiser](https://github.com/someoneishim31-arch/vesper-visualiser)** · Word-by-word synced music visualizer in Rust (Tauri v2) with global Windows SMTC, WASAPI loopback audio reactivity, Liquid Glass Spotify Library, playlist pinning, and 60fps kinetic lyrics.  
   <sub>Rust · TypeScript · Tauri v2</sub>
 - `MSN-02` **[Shadowhere](https://github.com/someoneishim31-arch/Shadowhere)** · Personal projects and experiments.
 
